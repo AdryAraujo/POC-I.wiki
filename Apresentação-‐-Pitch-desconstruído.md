@@ -1,3 +1,6 @@
+# Olá, Sou Adryelle Araujo da Silva
+> Estudante de Ciência da Computação na Universidade Federal de Sergipe
+
 # Áreas de Interesse
 * Desenvolvimento Web - Front-End
 * Wordpress
